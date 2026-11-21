@@ -1,0 +1,47 @@
+LevelTwo360 Source-Available Agency License, version 1.0
+Copyright © 2026 Michael Paul Vega. All rights reserved.
+
+Michael Paul Vega personally owns LevelTwo360 and grants the permissions below
+for his original software and documentation. Third-party components retain
+their own licenses and notices. This license does not limit rights granted by
+those licenses, by applicable law, or under the source host's platform terms.
+
+1. Eligible agencies
+Nonprofit housing organizations, nonprofit social-service organizations,
+public housing authorities and government-run housing programs may install
+and use LevelTwo360 without a software license fee for their own operations.
+A for-profit operator, including a for-profit affordable-housing provider,
+requires a paid written commercial license from Michael Paul Vega even when
+its clients or partners qualify for free use.
+
+2. Agency operations
+An eligible agency may inspect the source, make its own private deployment
+copy, host it through its chosen infrastructure providers, install official
+updates, back up and restore its installation and allow its staff and
+authorized guests to use its features. Its providers may make technical
+copies on its behalf for those purposes. Ordinary use of built-in settings,
+permissions, content editing, imports and exports is permitted. The agency
+keeps ownership and control of its hosting and agency data. Nothing here
+transfers ownership of its materials to the software owner.
+
+3. Reserved uses
+Resale, redistribution of the software, rebranding, use of the software to
+create a competing product, source modifications, commissioning outside
+custom development, and other commercial exploitation require prior written
+permission from Michael Paul Vega.
+Keep copyright and third-party notices with copies. This license grants no
+right to present a modified product as an official LevelTwo360 release.
+Sharing authorized apartment tours through the application is permitted.
+
+4. Services and separate agreements
+Customization, integrations, branding, installation assistance, training,
+support and Linux/Docker deployment may be offered for a fee under a separate
+agreement. None is required for an eligible agency to use the free Cloudflare
+edition. Requests for a commercial license or additional rights must be made
+to Michael Paul Vega.
+
+5. Warranty and liability
+To the extent permitted by applicable law, the software is provided as is,
+without warranties, including merchantability, fitness for a particular
+purpose and noninfringement. To that extent the owner is not liable for
+losses arising from use of the software. Nonwaivable rights remain in force.
