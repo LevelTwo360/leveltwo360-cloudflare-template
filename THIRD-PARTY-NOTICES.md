@@ -3,7 +3,7 @@
 The following components retain their upstream copyrights and terms.
 
 * Marzipano 0.10.2, copyright 2016 Google Inc., licensed under Apache License 2.0. Its full license is in dist/vendor/MARZIPANO-LICENSE. https://github.com/google/marzipano
-* The backup bundle includes @noble/ciphers 2.4.0 and fflate 0.8.2. See their MIT terms below and dist/vendor/BACKUP-LIBRARIES.md for build provenance.
+* The backup bundle includes @noble/ciphers 2.4.0 and fflate 0.8.3. See their MIT terms below and dist/vendor/BACKUP-LIBRARIES.md for build provenance.
 * The Cloudflare edition includes qrcode-generator 2.0.4 and the BIP-39 English word list. The 2,048 words match the MIT-licensed python-mnemonic reference distribution. https://github.com/trezor/python-mnemonic
 
 ## Noble

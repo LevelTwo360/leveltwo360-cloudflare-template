@@ -1,5 +1,9 @@
 # Install LevelTwo360 on your agency’s Cloudflare account
 
+Start with the [first-day checklist](PILOT.md#first-day-with-your-test-site). It covers sign-in, test rooms, guest links, and a backup. Use the [agency safety check](../docs/compliance/agency-packet.md) before you add real photos.
+
+A full restore cleans old photos and opens with all tours in draft and old guest links revoked. Check the staff list and all past withdrawals before sharing again. Old archives and the old installation keep their original data.
+
 ## Before you start
 
 Choose an installation owner authorized to manage the agency’s GitHub organization and Cloudflare account. Give a second authorized agency employee recovery access to both. Everyday staff sign in to LevelTwo360 separately.
@@ -32,8 +36,14 @@ Run these commands from the agency’s own source copy. Uppercase values are pla
 
 ```text
 npm run agency:maintenance -- keys PRIVATE_KEY_FILE PUBLIC_KEY_FILE
-npm run agency:maintenance -- backup ACCOUNT_ID WORKER_NAME BACKUP_FILE PUBLIC_KEY_FILE
 npm run agency:maintenance -- inspect ACCOUNT_ID WORKER_NAME
+# Compare the active version, D1 and KV identifiers with your installation record.
+# In PowerShell, set the receipt printed by inspect for this source.
+$env:LT360_MAINTENANCE_TARGET = "SOURCE_TARGET_RECEIPT"
+npm run agency:maintenance -- backup ACCOUNT_ID WORKER_NAME BACKUP_FILE PUBLIC_KEY_FILE
+npm run agency:maintenance -- inspect TARGET_ACCOUNT_ID TARGET_WORKER_NAME
+# Verify the destination identifiers and use its own receipt before restoring.
+$env:LT360_MAINTENANCE_TARGET = "DESTINATION_TARGET_RECEIPT"
 npm run agency:maintenance -- restore TARGET_ACCOUNT_ID TARGET_WORKER_NAME BACKUP_FILE PRIVATE_KEY_FILE TRUSTED_SHA256
 ```
 
