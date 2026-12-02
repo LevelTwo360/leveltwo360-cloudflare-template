@@ -6,6 +6,10 @@ A full restore cleans old photos and opens with all tours in draft and old guest
 
 ## Before you start
 
+Your agency site owner sets this up once. Start at the [LevelTwo360 install button](https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2FLevelTwo360%2Fleveltwo360-cloudflare-template). GitHub keeps a private copy of the app code for updates. Cloudflare runs the site. Choose a name for your agency's new copy. If the screen asks you to build from an empty folder, stop. Your site needs the files from the LevelTwo360 template.
+
+When the build passes, choose **Visit**. Use your saved temporary password to create your first Administrator. Staff can then sign in on the agency site. Your agency owns the site and its photos. Keep photos, passwords and backups out of GitHub. For help, give your site owner the build number and the step that stopped. Ask your backup contact to save and test an encrypted backup.
+
 Choose an installation owner authorized to manage the agency’s GitHub organization and Cloudflare account. Give a second authorized agency employee recovery access to both. Everyday staff sign in to LevelTwo360 separately.
 
 Cloudflare manages your subscription. LevelTwo360 supports Workers Free and Workers Paid and requires access to Workers Builds, Worker assets, D1, KV, and SQLite Durable Objects. Setup never checks your subscription, upgrades it, or adds a payment method. On Free, usage limits can interrupt service. On Paid, usage and builds may incur charges. Your agency monitors usage and costs.
