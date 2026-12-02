@@ -57,7 +57,7 @@ async function main(){
     const seed=await readSeed();
     if((settings===null)!==(seed===null))throw Error('The Worker changed before setup started.');
     verifyStores(config,await api('/d1/database/'+db.database_id),await api('/storage/kv/namespaces/'+kv.id),seed);
-    await bootstrap({table,seed,readSeed,query,keys:()=>api('/storage/kv/namespaces/'+kv.id+'/keys?limit=1'),
+    await bootstrap({table,seed,readSeed,query,keys:()=>api('/storage/kv/namespaces/'+kv.id+'/keys?limit=10'),
       migrate,deploy:()=>cli(['deploy','--keep-vars=false']),verifyLive:async()=>{
         const active=activeDeployment(await history());
         const bindings=(await readVersion(active.version)).resources.bindings;
