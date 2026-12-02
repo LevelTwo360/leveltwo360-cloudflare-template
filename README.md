@@ -4,7 +4,7 @@ LevelTwo360 lets agency staff create private apartment tours and share selected 
 
 **Who may use it free?** Eligible nonprofit housing and social-service organizations, public housing authorities and government-run housing programs may use the Cloudflare edition free of software license fees. For-profit providers, including affordable-housing businesses, need a paid commercial license. Cloudflare manages its own plans and usage charges.
 
-**Getting started.** Read the [agency installation guide](official/README.md). During deployment save your temporary setup key. When the build succeeds, open the displayed website address or choose **Visit ↗**. Your agency site will ask you to create its first Administrator. The setup key expires 60 minutes after database initialization.
+**Getting started.** Read the [agency installation guide](official/README.md). During deployment save your temporary password. When the build succeeds, open the displayed website address or choose **Visit ↗**. Your agency site will ask you to create its first Administrator. The temporary password expires 60 minutes after database initialization.
 
 **Maintenance.** Built-in settings, staff management, content editing and official updates are included. Keep your private repository and take verified backups. See the [installation and maintenance guide](official/README.md) and [encrypted backup guide](BACKUPS.md).
 
