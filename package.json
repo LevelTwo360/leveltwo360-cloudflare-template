@@ -5,7 +5,7 @@
   "cloudflare": {
     "bindings": {
       "TEMPORARY_ADMIN_PASSWORD": {
-        "description": "temporary password used to create administrator on the next screen. Create and save a random 32-character password now. After deployment, click Visit and enter this same temporary password."
+        "description": "Temporary password used to create your Administrator account on the next screen. Save a random 32-character password now. Use it after you click Visit."
       }
     }
   },
@@ -19,5 +19,8 @@
     "wrangler": "4.157.0"
   },
   "version": "0.2.0",
-  "license": "LicenseRef-LevelTwo360-Agency-1.0"
+  "license": "LicenseRef-LevelTwo360-Agency-1.0",
+  "overrides": {
+    "ws": "8.23.0"
+  }
 }

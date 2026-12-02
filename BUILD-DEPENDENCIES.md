@@ -92,6 +92,6 @@ These packages are installed by npm from the agency lockfile. License expression
 | unenv | 2.0.0-rc.24 | MIT |
 | workerd | 1.20261103.1 | Apache-2.0 |
 | wrangler | 4.157.0 | MIT OR Apache-2.0 |
-| ws | 8.21.0 | MIT |
+| ws | 8.23.0 | MIT |
 | youch | 4.1.0-beta.10 | MIT |
 | youch-core | 0.3.3 | MIT |
